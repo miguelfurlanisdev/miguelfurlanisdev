@@ -43,6 +43,7 @@ Focado na criação de sites **responsivos, modernos e funcionais**. Apaixonado 
 | 🚗 **Site Center Fix** | Landing page desenvolvida para a oficina mecânica Center Fix em Sorocaba. | [Acessar Projeto](https://centerfixsorocaba.netlify.app) |
 | 📷 **Site IZV Mídia** | Website criado para agência de mídia e fotografia. | [Acessar Projeto](https://izvmidia.netlify.app/) |
 | 📄 **Meu Portfólio** | Meu próprio Portfólio. | [Acessar Projeto](https://miguelfurlanisdev.netlify.app/) |
+| 💍 **Site Namoro** | Web site que desenvolvi para mim e minha namorada. | [Acessar Projeto](https://miguel-luani.vercel.app/) |
 
 ---
 
